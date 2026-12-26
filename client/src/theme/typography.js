@@ -1,0 +1,15 @@
+export const typography = {
+  fontFamily: '"Atkinson Hyperlegible Next", system-ui, sans-serif',
+  h1: { fontSize: 'clamp(2rem, 4vw, 2.75rem)', fontWeight: 700, lineHeight: 1.15 },
+  h2: { fontSize: '2rem', fontWeight: 700, lineHeight: 1.2 },
+  h3: { fontSize: '1.625rem', fontWeight: 700, lineHeight: 1.25 },
+  h4: { fontSize: '1.375rem', fontWeight: 600, lineHeight: 1.3 },
+  h5: { fontSize: '1.175rem', fontWeight: 600, lineHeight: 1.35 },
+  h6: { fontSize: '1rem', fontWeight: 600, lineHeight: 1.4 },
+  subtitle1: { fontSize: '1rem', fontWeight: 500 },
+  subtitle2: { fontSize: '0.875rem', fontWeight: 600 },
+  body1: { fontSize: '1rem', lineHeight: 1.6 },
+  body2: { fontSize: '0.875rem', lineHeight: 1.55 },
+  caption: { fontSize: '0.75rem', lineHeight: 1.5 },
+  button: { fontWeight: 600, textTransform: 'none' },
+};
