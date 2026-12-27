@@ -1,4 +1,5 @@
 import { Box, Typography, Button } from "@mui/material";
+import ApiStatus from "./components/common/ApiStatus";
 
 function App() {
   return (
@@ -24,6 +25,7 @@ function App() {
       <Button variant="contained">
         Get Started
       </Button>
+      <ApiStatus />
     </Box>
   );
 }
